@@ -1,0 +1,3 @@
+Synthetic candidate A
+Synthetic revision B
+Synthetic revision C
