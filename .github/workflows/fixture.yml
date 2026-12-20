@@ -1,0 +1,1 @@
+{"name":"synthetic-fixture","on":{"pull_request":{}},"permissions":{},"jobs":{"fixture":{"runs-on":"ubuntu-latest","steps":[{"run":"echo synthetic-fixture"}]}}}
