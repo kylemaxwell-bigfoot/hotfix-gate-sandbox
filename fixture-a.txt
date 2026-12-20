@@ -1,1 +1,2 @@
 Synthetic candidate A
+Synthetic revision B
